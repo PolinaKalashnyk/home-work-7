@@ -1,12 +1,14 @@
-/*
-Створіть об'єкт calculator, який буде мати методи:
-1. read() запитує два значення з допомогою prompt() і зберігає в властивостях об'єкта;
-2. sum() повертає суму цих двох значень;
-3. mul() повертає добуток цих двох значень.
-*/
-
 var calculator = {
-   // Ваш код
+   read: function () {
+      this.a = +prompt("Введіть перше число:");
+      this.b = +prompt("Введіть друге число:");
+   },
+   sum: function () {
+      return this.a + this.b;
+   },
+   mul: function () {
+      return this.a * this.b;
+   }
 };
 
 calculator.read();
